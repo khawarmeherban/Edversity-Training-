@@ -5,7 +5,9 @@ import { navigateTo, routeHref } from "./router.js?v=2";
 export async function renderProductsPage(container, { query = "", category = "" } = {}) {
   container.replaceChildren(loadingState("Finding your next everyday essential"));
   try {
-    const products = category ? await getProductsByCategory(category) : await getProducts();
+    const products = category
+      ? await getProductsByCategory(category)
+      : await getProducts({ limit: 100 });
     const normalizedQuery = query.trim().toLocaleLowerCase();
     const matching = normalizedQuery
       ? products.filter((product) => [product.name, product.category].some((value) => value.toLocaleLowerCase().includes(normalizedQuery)))

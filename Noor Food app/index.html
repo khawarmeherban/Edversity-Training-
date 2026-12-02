@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f5f1">
+    <meta
+      name="description"
+      content="Browse Noor Foods products and check current stock."
+    >
+    <title>Noor Foods | Product catalogue</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script type="module" src="./js/app.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Noor Foods home">Noor Foods<span>.</span></a>
+      <p class="header-note">Everyday essentials, from our shelves to yours.</p>
+    </header>
+
+    <main class="page">
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">The Noor Foods catalogue</p>
+        <h1 id="page-title">Good food, thoughtfully chosen.</h1>
+        <p>Browse products, check availability, and find the right ingredients.</p>
+      </section>
+
+      <section class="catalogue" aria-labelledby="catalogue-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Browse</p>
+            <h2 id="catalogue-title">Products</h2>
+          </div>
+          <p class="read-only-note">Live catalogue · Read only</p>
+        </div>
+
+        <form id="search-form" class="filters">
+          <label class="field search-field">
+            <span>Search products</span>
+            <input
+              type="search"
+              name="search"
+              placeholder="Rice, oil, spices..."
+              autocomplete="off"
+            >
+          </label>
+
+          <label class="field">
+            <span>Category</span>
+            <select name="category_id" id="category-filter">
+              <option value="">All categories</option>
+            </select>
+          </label>
+
+          <label class="stock-filter">
+            <input type="checkbox" name="in_stock" value="true">
+            <span>In stock only</span>
+          </label>
+
+          <button class="button" type="submit">Search</button>
+          <button class="button button-secondary" type="reset">Clear</button>
+        </form>
+
+        <p id="category-message" class="inline-message" aria-live="polite"></p>
+        <p id="results-status" class="results-status" role="status" aria-live="polite">
+          Loading products...
+        </p>
+        <div id="product-list" class="product-grid" aria-busy="true"></div>
+        <div id="error-panel" class="error-panel" role="alert" hidden></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Noor Foods · Fresh choices for every day</p>
+      <p>Product information is provided by the Noor Foods API.</p>
+    </footer>
+  </body>
+</html>

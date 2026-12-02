@@ -12,21 +12,21 @@ async function request(path) {
   }
 
   if (!response.ok) {
-    let detail = `Request failed (${response.status}).`;
+    let message = `Request failed (${response.status}).`;
+
     try {
       const body = await response.json();
-      if (typeof body.detail === "string") detail = body.detail;
-    } catch (error) {
-      // Some HTTP errors have no JSON response body.
-    }
-    throw new Error(detail);
+      if (typeof body.detail === "string") message = body.detail;
+    } catch {}
+
+    throw new Error(message);
   }
 
   return response.status === 204 ? null : response.json();
 }
 
-export function getProducts() {
-  return request("/products?limit=100").then(normalizeProducts);
+export function getProducts({ limit = 10 } = {}) {
+  return request(`/products?limit=${encodeURIComponent(limit)}`).then(normalizeProducts);
 }
 
 export async function getProductById(id) {
