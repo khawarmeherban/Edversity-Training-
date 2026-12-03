@@ -1,0 +1,24 @@
+# The Noor Foods database container must be running on the host first.
+services:
+  web:
+    build: .
+    environment:
+      DATABASE_URL: postgresql+psycopg://postgres:postgres@host.docker.internal:5433/noor_foods
+      DEBUG: "false"
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:?Set JWT_SECRET_KEY before running compose.app.yaml}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "8000:8000"
+    command: ["sh", "-c", "alembic upgrade head && fastapi run"]
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 3

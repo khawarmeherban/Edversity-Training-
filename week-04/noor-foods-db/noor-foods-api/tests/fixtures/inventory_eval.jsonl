@@ -1,0 +1,2 @@
+{"name":"strict threshold boundary","threshold":30,"products":[{"product_id":1,"name":"Sella basmati rice","stock_quantity":29},{"product_id":2,"name":"Sunflower oil","stock_quantity":30},{"product_id":3,"name":"Red lentils","stock_quantity":45}],"expected_low_stock_ids":[1]}
+{"name":"zero stock and alternate threshold","threshold":10,"products":[{"product_id":4,"name":"Ground turmeric","stock_quantity":0},{"product_id":5,"name":"Whole wheat flour","stock_quantity":10}],"expected_low_stock_ids":[4]}

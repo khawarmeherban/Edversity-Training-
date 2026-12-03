@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f1">
+  <meta name="description" content="KMS Store — considered goods for everyday rituals.">
+  <title>KMS Store — Considered goods</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <script type="module" src="./js/app.js?v=2"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="announcement">A little more intention in every day <span aria-hidden="true">—</span> Welcome to KMS Store
+  </div>
+  <header class="site-header">
+    <a class="wordmark" href="#/" aria-label="KMS Store home">KMS Store<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"
+      aria-label="Open navigation">
+      <span></span><span></span>
+    </button>
+    <nav id="primary-navigation" class="primary-navigation" aria-label="Main navigation">
+      <a href="#/" data-nav="/">Home</a>
+      <a href="#/products" data-nav="/products">Products</a>
+      <a href="#/categories" data-nav="/categories">Categories</a>
+      <a href="#/contact" data-nav="/contact">Contact</a>
+    </nav>
+    <form class="search-form" role="search" aria-label="Search products">
+      <label class="sr-only" for="site-search">Search products</label>
+      <input id="site-search" name="q" type="search" placeholder="Search the collection" autocomplete="off">
+      <button type="submit" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="10.8" cy="10.8" r="6.8"></circle>
+          <path d="m16 16 4.5 4.5"></path>
+        </svg>
+      </button>
+    </form>
+  </header>
+  <main id="main" tabindex="-1">
+    <div id="app" aria-live="polite"></div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div>
+        <a class="wordmark footer-wordmark" href="#/">KMS Store<span>.</span></a>
+        <p>Everyday essentials, chosen with intention.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#/products">Shop all</a>
+        <a href="#/categories">Browse categories</a>
+        <a href="#/contact">Get in touch</a>
+      </div>
+      <div class="footer-note">
+        <span class="eyebrow">A considered kind of everyday</span>
+        <p>Less noise. Better choices.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="current-year"></span> KMS Store</span>
+      <span>Thoughtful goods for everyday living.</span>
+    </div>
+  </footer>
+</body>
+
+</html>

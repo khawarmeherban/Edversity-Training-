@@ -1,0 +1,58 @@
+[project]
+name = "noor-foods-api"
+version = "0.1.0"
+description = "An API for Noor Foods products, orders and stock"
+readme = "README.md"
+authors = [
+    { name = "khawar", email = "56760177+khawarmeherban@users.noreply.github.com" }
+]
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "alembic>=1.20.1",
+    "argon2-cffi-bindings<26.2",
+    "email-validator>=2.2.0",
+    "fastapi[standard]>=0.163.2",
+    "httpx>=0.28.1",
+    "pyjwt>=2.10.1",
+    "pwdlib[argon2]>=0.2.1",
+    "psycopg[binary]>=3.3.9",
+    "pydantic-settings>=2.16.3",
+    "sqlmodel>=0.0.50",
+]
+
+[dependency-groups]
+dev = [
+    "coverage>=7.10.0",
+    "mypy>=1.15.0",
+    "pytest>=8.4.0",
+    "ruff>=0.15.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.fastapi]
+entrypoint = "noor_foods_api.main:app"
+
+[tool.mypy]
+python_version = "3.14"
+warn_unused_ignores = true
+warn_redundant_casts = true
+disallow_incomplete_defs = true
+no_implicit_optional = true
+exclude = [
+    "^tests/",
+    "^alembic/versions/",
+]
+
+[tool.coverage.run]
+branch = true
+source = ["noor_foods_api"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

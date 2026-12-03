@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en" data-theme="corporate">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fb">
+    <meta
+      name="description"
+      content="Khawar Meherban builds practical APIs, database-backed tools, and thoughtful web experiences."
+    >
+    <title>Khawar Meherban | Software Engineer</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="min-h-screen bg-base-200 text-base-content">
+    <header class="navbar flex-col gap-3 bg-base-100 px-4 shadow-sm md:flex-row md:px-8">
+      <div class="md:flex-1">
+        <a class="btn btn-ghost text-xl" href="#home" aria-label="Khawar Meherban home">
+          Khawar Meherban
+        </a>
+      </div>
+      <nav class="flex flex-wrap justify-center gap-1" aria-label="Main navigation">
+        <a class="btn btn-ghost btn-sm" href="#about">About</a>
+        <a class="btn btn-ghost btn-sm" href="#projects">Projects</a>
+        <a class="btn btn-ghost btn-sm" href="#skills">Skills</a>
+        <a class="btn btn-ghost btn-sm" href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero bg-base-100 px-4 py-16 md:py-24">
+        <div class="hero-content w-full max-w-5xl flex-col items-start gap-10 md:flex-row md:items-center">
+          <div class="avatar placeholder">
+            <div class="w-28 rounded-full bg-primary text-primary-content md:w-36">
+              <span class="text-4xl font-semibold">KM</span>
+            </div>
+          </div>
+          <div class="max-w-2xl">
+            <p class="badge badge-primary badge-outline mb-4">
+              Forward Deployed Engineer in training
+            </p>
+            <h1 class="text-4xl font-bold tracking-tight md:text-6xl">
+              Building useful software for real-world workflows.
+            </h1>
+            <p class="py-6 text-lg leading-relaxed text-base-content/70">
+              I’m Khawar, a developer learning to connect customer needs with
+              practical software. My current work focuses on Python APIs,
+              PostgreSQL, and clear, responsive web experiences.
+            </p>
+            <div class="flex flex-wrap gap-3">
+              <a class="btn btn-primary" href="#projects">Explore my projects</a>
+              <a
+                class="btn btn-outline"
+                href="https://github.com/khawarmeherban"
+                target="_blank"
+                rel="noreferrer"
+              >
+                GitHub profile
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="mx-auto max-w-5xl px-4 py-16">
+        <h2 class="mb-8 text-3xl font-bold">About</h2>
+        <div class="flex flex-col gap-8 text-lg leading-relaxed md:flex-row">
+          <div class="space-y-4 md:flex-2">
+            <p>
+              I enjoy turning a clearly understood problem into a small,
+              dependable tool. I’m building my skills across backend
+              engineering, frontend fundamentals, and responsible AI
+              integrations.
+            </p>
+            <p>
+              My approach is to understand the workflow first, keep the design
+              straightforward, and verify behavior with tests and real data.
+            </p>
+          </div>
+          <ul class="space-y-3 rounded-lg border border-base-300 bg-base-100 p-6 md:flex-1">
+            <li><span class="font-semibold">Focus:</span> APIs and data-backed tools</li>
+            <li><span class="font-semibold">Currently learning:</span> AI engineering</li>
+            <li><span class="font-semibold">Working style:</span> Plan, build, verify</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="projects" class="bg-base-100 px-4 py-16">
+        <div class="mx-auto max-w-5xl">
+          <div class="mb-8">
+            <p class="badge badge-secondary badge-outline mb-3">Selected work</p>
+            <h2 class="text-3xl font-bold">Projects</h2>
+          </div>
+          <div class="grid gap-6 md:grid-cols-2">
+            <article class="card card-border bg-base-100 shadow-sm">
+              <div class="card-body">
+                <h3 class="card-title">Noor Foods API</h3>
+                <p class="text-base-content/70">
+                  A PostgreSQL-backed service for product discovery, low-stock
+                  reporting, staff-authenticated orders, and inventory updates.
+                </p>
+                <div class="card-actions mt-3">
+                  <span class="badge badge-soft badge-primary">Python</span>
+                  <span class="badge badge-soft badge-primary">FastAPI</span>
+                  <span class="badge badge-soft badge-primary">PostgreSQL</span>
+                </div>
+              </div>
+            </article>
+            <article class="card card-border bg-base-100 shadow-sm">
+              <div class="card-body">
+                <h3 class="card-title">Noor Foods catalogue</h3>
+                <p class="text-base-content/70">
+                  A responsive storefront that searches the live API, displays
+                  product details, and gives authorized staff an order form.
+                </p>
+                <div class="card-actions mt-3">
+                  <span class="badge badge-soft badge-primary">HTML</span>
+                  <span class="badge badge-soft badge-primary">CSS</span>
+                  <span class="badge badge-soft badge-primary">JavaScript</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="mx-auto max-w-5xl px-4 py-16">
+        <h2 class="mb-8 text-3xl font-bold">Tools I’m learning and using</h2>
+        <div class="flex flex-wrap gap-3" aria-label="Technical skills">
+          <span class="badge badge-lg badge-outline">Python</span>
+          <span class="badge badge-lg badge-outline">FastAPI</span>
+          <span class="badge badge-lg badge-outline">SQLModel</span>
+          <span class="badge badge-lg badge-outline">PostgreSQL</span>
+          <span class="badge badge-lg badge-outline">Alembic</span>
+          <span class="badge badge-lg badge-outline">HTML</span>
+          <span class="badge badge-lg badge-outline">CSS</span>
+          <span class="badge badge-lg badge-outline">JavaScript</span>
+          <span class="badge badge-lg badge-outline">Tailwind CSS</span>
+          <span class="badge badge-lg badge-outline">pytest</span>
+        </div>
+      </section>
+
+      <section id="contact" class="bg-primary px-4 py-16 text-primary-content">
+        <div class="mx-auto flex max-w-5xl flex-col gap-5 md:flex-row md:items-center md:justify-between">
+          <div>
+            <h2 class="text-3xl font-bold">Let’s connect</h2>
+            <p class="mt-2 max-w-xl text-primary-content/80">
+              Find my current learning projects and code on GitHub.
+            </p>
+          </div>
+          <a
+            class="btn border-primary-content bg-primary-content text-primary hover:bg-primary-content/90"
+            href="https://github.com/khawarmeherban"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Visit GitHub
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer footer-center bg-base-300 p-6 text-base-content">
+      <p>© 2026 Khawar Meherban · Built with Tailwind CSS and daisyUI.</p>
+    </footer>
+  </body>
+</html>
